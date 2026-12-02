@@ -1,9 +1,18 @@
-<h1 align="center">Breno Gonçalves</h1>
-<p align="center"><strong>Desenvolvedor de software · .NET, C# e SQL Server</strong></p>
-<p align="center">
-  <a href="https://www.linkedin.com/in/breno-gon%C3%A7alves-dev/"><img alt="LinkedIn de Breno Gonçalves" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square"></a>
-  <a href="https://github.com/brenogoncalves1?tab=repositories"><img alt="Ver todos os repositórios" src="https://img.shields.io/badge/Ver_reposit%C3%B3rios-30363D?style=flat-square&logo=github&logoColor=white"></a>
-</p>
+<table>
+  <tr>
+    <td width="58%" valign="middle">
+      <h1>Breno Gonçalves</h1>
+      <p><strong>Desenvolvedor de software</strong><br>.NET · C# · SQL Server</p>
+      <p>
+        <a href="https://www.linkedin.com/in/breno-gon%C3%A7alves-dev/"><img alt="LinkedIn de Breno Gonçalves" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square"></a>
+        <a href="https://github.com/brenogoncalves1?tab=repositories"><img alt="Ver todos os repositórios" src="https://img.shields.io/badge/Ver_reposit%C3%B3rios-30363D?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
+      </p>
+    </td>
+    <td width="42%" valign="middle">
+      <img src="./profile-hero.jpg" width="340" alt="Ilustração em roxo e azul com editor de código, terminal e banco de dados">
+    </td>
+  </tr>
+</table>
 
 ## Sobre mim
 
